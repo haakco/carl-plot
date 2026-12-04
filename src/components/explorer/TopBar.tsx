@@ -8,7 +8,15 @@ export function TopBar() {
 
 	return (
 		<header className="flex h-10 shrink-0 items-center justify-between border-b px-3">
-			<span className="font-sans text-[13px] font-medium text-foreground">Complex Explorer</span>
+			<span className="font-sans text-[13px] font-medium text-foreground">
+				Complex Explorer{" "}
+				<a
+					href="https://haak.co/"
+					className="font-normal text-muted-foreground underline hover:text-foreground"
+				>
+					by HaakCo
+				</a>
+			</span>
 
 			{/* biome-ignore lint/a11y/useSemanticElements: segmented control needs role="group" */}
 			<div

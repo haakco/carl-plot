@@ -29,13 +29,13 @@ describe("getStabilityColor", () => {
 });
 
 describe("snapToGrid", () => {
-	it("snaps to quarter increments", () => {
-		expect(snapToGrid(0.13)).toBe(0.25);
-		expect(snapToGrid(0.37)).toBe(0.25);
-		expect(snapToGrid(0.63)).toBe(0.75);
+	it("snaps to hundredth increments", () => {
+		expect(snapToGrid(0.134)).toBe(0.13);
+		expect(snapToGrid(0.376)).toBe(0.38);
+		expect(snapToGrid(-0.634)).toBe(-0.63);
 	});
 
-	it("preserves exact quarter values", () => {
+	it("preserves values already on the grid", () => {
 		expect(snapToGrid(0.5)).toBe(0.5);
 		expect(snapToGrid(1.0)).toBe(1.0);
 		expect(snapToGrid(-0.25)).toBe(-0.25);
