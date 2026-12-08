@@ -3,7 +3,15 @@ allowBuilds:
   undici: true
 
 overrides:
-  undici: ^7.29.0
+  "undici": "^7.30.2"
   postcss: ^8.5.18
   esbuild: ^0.28.1
   "@babel/core": ^7.29.6
+  # Patched releases for open security advisories (2026-12-08).
+  "browserslist@<4.28.8": "4.28.8"
+  "source-map-js@<1.2.2": "1.2.2"
+  "baseline-browser-mapping@>=2.0.0 <2.11.0": "2.11.0"
+  "fflate@>=0.8.0 <0.8.3": "0.8.3"
+  "fflate@<0.6.11": "0.6.11"
+  # Patched releases for open security advisories (2026-12-08).
+  "cross-spawn@>=7.0.0 <7.1.2": "7.1.2"
